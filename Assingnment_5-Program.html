@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netlify file deploy</title>
+</head>
+<body>
+    <h2>Step 1: Create a Netlify Account</h2>
+    1. Go to Netlify.<br>
+    2. Click Sign up (usually in the top-right corner).<br>
+    3. Choose one of the signup options:<br>
+    o GitHub<br>
+    o GitLab<br>
+    o Bitbucket<br>
+    o Email (create directly with your email)<br>
+    4. If signing up via email, fill in your name, email, and password, then verify your email address.<br>
+    ________________________________________
+    <h2>Step 2: Prepare Your Project</h2>
+    1. Make sure your project is ready for deployment:<br>
+    o For static sites, ensure you have an index.html file at the root of your project folder.<br>
+    o Include all CSS, JS, images, and assets.<br>
+    2. Compress your project folder into a ZIP file if you want to upload it directly. Alternatively, you can link a Git
+    repository (GitHub/GitLab/Bitbucket).<br>
+    ________________________________________
+    <h2>Step 3: Log In to Netlify</h2>
+    1. Go to Netlify Login.<br>
+    2. Log in with the account you just created.<br>
+    ________________________________________
+    <h2>Step 4: Upload Your Project</h2>
+    There are two main ways to deploy a site on Netlify:<br>
+    ________________________________________
+    <h3>Option 1: Drag-and-Drop (Quickest)</h3>
+    1. On the Netlify dashboard, click “Add new site” → “Deploy manually”.<br>
+    2. Drag your project folder (or ZIP file) into the upload area.<br>
+    3. Wait for the deployment to finish.<br>
+    4. Netlify will give you a temporary URL (you can rename it later).<br>
+    ________________________________________
+    <h3>Option 2: Deploy from Git (Recommended)</h3>
+    1. Push your project to a Git repository (GitHub/GitLab/Bitbucket).<br>
+    2. On Netlify, click “Add new site” → “Import from Git”.<br>
+    3. Choose your Git provider and authorize Netlify to access your repositories.<br>
+    4. Select the repository containing your project.<br>
+    5. Set the build command and publish directory:<br>
+    o For static sites: leave build command empty, and set publish directory to / or the folder containing index.html.<br>
+    o For React/Next.js/Vue apps: you may need npm run build and build as the directory.<br>
+    6. Click Deploy Site. Netlify will build and deploy automatically.<br>
+    ________________________________________
+    <h2>Step 5: Access Your Site</h2>
+    1. After deployment, Netlify gives a random URL.<br>
+    2. Share your deployed project link!<br>
+    
+    <h1>Netlify Link</h1>
+    <a href="https://portfolio-labrecord.netlify.app/">Click link for netlify</a>
+
+</body>
+</html>
